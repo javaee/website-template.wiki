@@ -17,7 +17,7 @@
 * https://javaee.github.io/javaserverfaces-spec
 * https://javaee.github.io/metro-jaxws-commons
 * https://javaee.github.io/jms-spec
-* https://javaee.github.io/jsonb-spec
+* ~~https://javaee.github.io/jsonb-spec~~
 * https://javaee.github.io/jsonp
 * https://javaee.github.io/json-processing-spec
 * https://javaee.github.io/javaee-jsp-api
